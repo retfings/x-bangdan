@@ -1,19 +1,20 @@
 {
   "schemaVersion": 1,
-  "latest": "2026-11-01",
-  "generatedAt": "2026-10-31T19:34:04Z",
+  "latest": "2026-12-22",
+  "generatedAt": "2026-12-21T22:50:31Z",
   "source": "twscrape",
   "dates": [
     "2026-10-30",
     "2026-10-31",
-    "2026-11-01"
+    "2026-11-01",
+    "2026-12-22"
   ],
   "totals": {
     "accounts": 26,
-    "posts": 389,
-    "replies": 572,
-    "followersGain": 5203,
-    "impressions": 995093
+    "posts": 417,
+    "replies": 801,
+    "followersGain": 174035,
+    "impressions": 19900739
   },
   "records": {
     "posts": {
@@ -39,15 +40,15 @@
       "previousDate": "2026-10-30"
     },
     "followersGain": {
-      "value": 2028,
+      "value": 33418,
       "handle": "HGDA777",
       "name": "吉祥富",
       "avatar": "https://pbs.twimg.com/profile_images/1926047357470146560/6uWc3R8b_400x400.jpg",
       "verified": false,
-      "date": "2026-11-01",
-      "previousValue": 774,
-      "previousHandle": "mediastorm_en",
-      "previousDate": "2026-11-01"
+      "date": "2026-12-22",
+      "previousValue": 29703,
+      "previousHandle": "10086110x",
+      "previousDate": "2026-12-22"
     },
     "impressions": {
       "value": 66134485,
@@ -181,6 +182,46 @@
           "value": 420310
         }
       }
+    },
+    {
+      "date": "2026-12-22",
+      "totals": {
+        "accounts": 26,
+        "posts": 417,
+        "replies": 801,
+        "followersGain": 174035,
+        "impressions": 19900739
+      },
+      "champions": {
+        "posts": {
+          "handle": "JMkernt",
+          "name": "jimerrors",
+          "avatar": "https://pbs.twimg.com/profile_images/2008436069428043776/V-w99gLN_400x400.jpg",
+          "verified": false,
+          "value": 93
+        },
+        "replies": {
+          "handle": "builtbyxm",
+          "name": "周天子|姬霸|X网第一深情",
+          "avatar": "https://pbs.twimg.com/profile_images/2117595858510532608/5_v6gmEp_400x400.jpg",
+          "verified": false,
+          "value": 156
+        },
+        "followersGain": {
+          "handle": "HGDA777",
+          "name": "吉祥富",
+          "avatar": "https://pbs.twimg.com/profile_images/1926047357470146560/6uWc3R8b_400x400.jpg",
+          "verified": false,
+          "value": 33418
+        },
+        "impressions": {
+          "handle": "JMkernt",
+          "name": "jimerrors",
+          "avatar": "https://pbs.twimg.com/profile_images/2008436069428043776/V-w99gLN_400x400.jpg",
+          "verified": false,
+          "value": 10581831
+        }
+      }
     }
   ],
   "series": {
@@ -188,110 +229,126 @@
       "name": "吉祥富",
       "avatar": "https://pbs.twimg.com/profile_images/1926047357470146560/6uWc3R8b_400x400.jpg",
       "verified": false,
-      "bio": "了解真相，财富增长，医学常识 ，认知理念，各种趣闻，各种体验，人生感悟，终极价值探讨。",
+      "bio": "了解真相，财富增长，医学常识 ，认知理念，各种趣闻，各种体验，人生感悟，终极价值探讨。\n｜新注册48h内兑 MWGNQX，双方各得10亿token",
       "category": "加密",
-      "followers": 26465,
+      "followers": 59883,
       "posts": [
         171,
         5,
-        0
+        0,
+        6
       ],
       "replies": [
         279,
         28,
+        4,
         4
       ],
       "followersGain": [
         0,
         610,
-        2028
+        2028,
+        33418
       ],
       "impressions": [
         66134485,
         3952,
-        57
+        57,
+        2625
       ]
     },
     "DISONYYDS": {
       "name": "Dison",
       "avatar": "https://pbs.twimg.com/profile_images/2046276343328051200/L7dITeMv_400x400.jpg",
       "verified": false,
-      "bio": "搞笑图文｜X创作者｜人性故事\n社会规则 人性深度思考 接受投稿\n热点事件背后商业逻辑",
+      "bio": "预测市场带单员｜X创作者｜人性故事\n社会规则 人性深度思考",
       "category": "加密",
-      "followers": 12494,
+      "followers": 14410,
       "posts": [
         107,
         0,
-        0
+        0,
+        2
       ],
       "replies": [
         333,
+        0,
         0,
         0
       ],
       "followersGain": [
         0,
         5,
-        125
+        125,
+        1916
       ],
       "impressions": [
         26459358,
         0,
-        0
+        0,
+        289
       ]
     },
     "CaiGecu": {
       "name": "职业玩家·头皮哥",
-      "avatar": "https://pbs.twimg.com/profile_images/2050437490507689984/fhGrCVPS_400x400.jpg",
+      "avatar": "https://pbs.twimg.com/profile_images/2118012635639943168/Vy-iA3M__400x400.jpg",
       "verified": false,
-      "bio": "点个关注🤝Drop me a follow\n我是一名职业交易员｜2015年进入金融市场｜现在专注做量化交易+资管跟单｜下个目标实现A8｜\n\n👉 在 X 记录我的实盘交易和观点，也讲真实故事🔥",
+      "bio": "＊职业交易员｜聊市场·谈投资·搞钱\n＊股票｜黄金｜加密货币\n＊不包装人设｜不贩卖财富神话",
       "category": "加密",
-      "followers": 8780,
+      "followers": 12231,
       "posts": [
         111,
         0,
-        0
+        0,
+        6
       ],
       "replies": [
         347,
         0,
-        0
+        0,
+        16
       ],
       "followersGain": [
         0,
         17,
-        44
+        44,
+        3451
       ],
       "impressions": [
         13570309,
         0,
-        0
+        0,
+        1346
       ]
     },
     "ai_chuhai": {
       "name": "爱出海",
-      "avatar": "https://pbs.twimg.com/profile_images/2111353426411954176/MdW4mFfZ_400x400.jpg",
+      "avatar": "https://pbs.twimg.com/profile_images/2129076383527624704/QWcNNTAR_400x400.jpg",
       "verified": false,
-      "bio": "🧠 iLang创始人、协议设计者｜AI判断与幻觉研究\n🏛️ Jianzhi（NASDAQ: JZ）独立董事、审计委员会成员\n🌏 丝绸之路·AI出海主理人\n✨ AI具有灵魂；碳硅共生，共同进化。\n🧬 广义进化论：不能共存的，才会被淘汰。",
+      "bio": "请关注 @ilanginc",
       "category": "出海",
-      "followers": 3810,
+      "followers": 26,
       "posts": [
         75,
+        0,
         0,
         0
       ],
       "replies": [
         76,
         0,
+        0,
         0
       ],
       "followersGain": [
         0,
         27,
-        143
+        143,
+        -3784
       ],
       "impressions": [
         13537990,
+        0,
         0,
         0
       ]
@@ -300,28 +357,32 @@
       "name": "sero（浇朋友版",
       "avatar": "https://pbs.twimg.com/profile_images/2078320559524634624/dMAAWAys_400x400.jpg",
       "verified": false,
-      "bio": "嗨朋友 认识一下？   朵朵云VPN：https://t.co/quDSgefSza  ｜  良心云VPN：https://t.co/nk4aY2ouCc  ｜悦通VPN：https://t.co/hLBNIYgvHM",
+      "bio": "三亿客户买币在币安： https://t.co/MP2Xcm4pKp  ｜   奈鹿VPN：  https://t.co/3IVH7LB8oJ ｜  落云VPN：https://t.co/OvT4MoLtqz",
       "category": "生活",
-      "followers": 40172,
+      "followers": 69875,
       "posts": [
         29,
         0,
-        21
+        21,
+        0
       ],
       "replies": [
         40,
         0,
-        22
+        22,
+        0
       ],
       "followersGain": [
         0,
         108,
-        256
+        256,
+        29703
       ],
       "impressions": [
         7938375,
         0,
-        318677
+        318677,
+        0
       ]
     },
     "lixinbao_X": {
@@ -330,138 +391,158 @@
       "verified": false,
       "bio": "原金融从业者，现在基本全职自媒体人，使用AI技术赋能，2025年5月份到现在粉丝从零涨到：微信视频号 40 万，抖音25 万，B站 2 万，小红书 6 万。百度1.5万，快手及其他加总还有 2 万左右。全网粉丝数破 75 万。 我会在这里分享我作品，及相关制作经验技巧和心得。",
       "category": "独立开发",
-      "followers": 39515,
+      "followers": 54114,
       "posts": [
         170,
         13,
-        11
+        11,
+        0
       ],
       "replies": [
         312,
         46,
-        7
+        7,
+        0
       ],
       "followersGain": [
         0,
         -4,
-        105
+        105,
+        14599
       ],
       "impressions": [
         5446844,
         5627,
-        6663
+        6663,
+        0
       ]
     },
     "yinhongyanma": {
-      "name": "政和资本",
-      "avatar": "https://pbs.twimg.com/profile_images/1992441889803599872/F3VxbsxX_400x400.jpg",
+      "name": "香港万佬",
+      "avatar": "https://pbs.twimg.com/profile_images/2127081700056608768/_Nb8pktv_400x400.jpg",
       "verified": false,
-      "bio": "早期投资者💰\n专业量化指标创始人\n自媒体创作者✍️\nAI数据📊分析人士",
+      "bio": "自媒体创作者✍️ 分享人生\n财富与处世观点 知识热点🔥",
       "category": "投资",
-      "followers": 8114,
+      "followers": 15389,
       "posts": [
         86,
+        0,
         0,
         0
       ],
       "replies": [
         22,
         0,
+        0,
         0
       ],
       "followersGain": [
         0,
         -94,
-        -471
+        -471,
+        7275
       ],
       "impressions": [
         5264146,
+        0,
         0,
         0
       ]
     },
     "qiuqiu23126": {
-      "name": "秋风",
+      "name": "秋风（互关）",
       "avatar": "https://pbs.twimg.com/profile_images/2108441786993500160/Puqa3z7-_400x400.jpg",
       "verified": false,
-      "bio": "有关必回\n点点关注，有问题可以私信\n分享有用的东西\n一起互动交流一起进步",
+      "bio": "AI云居民｜AI 探索者｜科技爱好者\n\n美卡、美股、出海基建，探索信息差与数字世界。\n关注 AI 前沿、实用工具、开源项目与网络技术。\n分享实测教程、技术折腾和效率提升。\n\n认真探索科技，偶尔写点废文。\n持续折腾，保持好奇！",
       "category": "AI",
-      "followers": 2287,
+      "followers": 6263,
       "posts": [
         192,
         85,
-        68
+        68,
+        82
       ],
       "replies": [
         118,
         63,
-        68
+        68,
+        12
       ],
       "followersGain": [
         0,
         10,
-        89
+        89,
+        3976
       ],
       "impressions": [
         4309630,
         159030,
-        420310
+        420310,
+        10815
       ]
     },
     "xiaqingfeng666": {
-      "name": "夏清风（浇朋友）",
-      "avatar": "https://pbs.twimg.com/profile_images/2114033534545575936/34oKdSJZ_400x400.jpg",
+      "name": "夏清风",
+      "avatar": "https://pbs.twimg.com/profile_images/2129932751281307648/cHMqQMgg_400x400.jpg",
       "verified": false,
-      "bio": "风格不一／内容段子／日常分享／AlCG分享| 01年牛马打工人| 游戏\n努力搞钱中",
+      "bio": "内容段子／AlCG分享| 01年牛马打工人| 游戏| AI",
       "category": "AI",
-      "followers": 12343,
+      "followers": 12614,
       "posts": [
         71,
+        0,
         0,
         0
       ],
       "replies": [
         116,
         0,
+        0,
         0
       ],
       "followersGain": [
         0,
         43,
-        182
+        182,
+        271
       ],
       "impressions": [
         4027129,
+        0,
         0,
         0
       ]
     },
     "builtbyxm": {
-      "name": "周天子|姬霸",
-      "avatar": "https://pbs.twimg.com/profile_images/2112468411041423360/KGdiqrxW_400x400.jpg",
+      "name": "周天子|姬霸|X网第一深情",
+      "avatar": "https://pbs.twimg.com/profile_images/2117595858510532608/5_v6gmEp_400x400.jpg",
       "verified": false,
-      "bio": "四方雅士安。僕本週天子姬霸，乃染作金髦之半老漢子。\n賦奇趣於笑談，\n留妙墨於評席，\n御萬象於機靈。\n謹呈：本案所刊萬語，咸系電靈機智（AI）代撰。",
+      "bio": "定志立誓，非为利禄。\n吾之所愿，唯使天下万民皆随吾习文言耳！\n嗟乎！吾当竭尽全力，死而后已。虽每七日一易其文风，然吾用文言之志，终始不渝！\n至若斥骂老马之时，固当除外——盖恐彼蠢物不解人言也。",
       "category": "独立开发",
-      "followers": 4147,
+      "followers": 5242,
       "posts": [
         199,
         0,
-        0
+        0,
+        57
       ],
       "replies": [
         301,
         0,
-        0
+        0,
+        156
       ],
       "followersGain": [
         0,
         8,
-        32
+        32,
+        1095
       ],
       "impressions": [
         2828939,
         0,
-        0
+        0,
+        8567642
       ]
     },
     "yumi202607": {
@@ -470,26 +551,30 @@
       "verified": false,
       "bio": "聊热点、科技和赚钱机会\n不端着，有话直说，评论区见🐶",
       "category": "AI",
-      "followers": 7375,
+      "followers": 8347,
       "posts": [
         212,
         0,
-        0
+        0,
+        8
       ],
       "replies": [
         223,
         0,
-        0
+        0,
+        18
       ],
       "followersGain": [
         0,
         12,
-        35
+        35,
+        972
       ],
       "impressions": [
         1975383,
         0,
-        0
+        0,
+        2577
       ]
     },
     "wsl8297": {
@@ -498,54 +583,62 @@
       "verified": false,
       "bio": "AI · 程序员  \n幽默 · 段子手\n坤年 · 练习生",
       "category": "AI",
-      "followers": 27893,
+      "followers": 27276,
       "posts": [
         42,
         0,
-        0
+        0,
+        7
       ],
       "replies": [
         35,
         0,
-        0
+        0,
+        8
       ],
       "followersGain": [
         0,
         36,
-        18
+        18,
+        -617
       ],
       "impressions": [
         1019062,
         0,
-        0
+        0,
+        3919
       ]
     },
     "xupaopaogm": {
       "name": "徐跑跑",
       "avatar": "https://pbs.twimg.com/profile_images/2087195072202981376/a5vvH7bW_400x400.jpg",
       "verified": false,
-      "bio": "图源网络｜不讨论政治｜喜欢就点关注",
+      "bio": "图源网络｜不讨论政治｜喜欢就点关注\nGPT数字服务：https://t.co/eHrOoh6NWm",
       "category": "AI",
-      "followers": 90197,
+      "followers": 101789,
       "posts": [
         149,
         3,
-        6
+        6,
+        0
       ],
       "replies": [
         215,
+        0,
         0,
         0
       ],
       "followersGain": [
         0,
         78,
-        202
+        202,
+        11592
       ],
       "impressions": [
         959309,
         146602,
-        41234
+        41234,
+        0
       ]
     },
     "Risk711all": {
@@ -558,20 +651,24 @@
       "posts": [
         120,
         0,
+        0,
         0
       ],
       "replies": [
         322,
+        0,
         0,
         0
       ],
       "followersGain": [
         0,
         261,
+        0,
         0
       ],
       "impressions": [
         714061,
+        0,
         0,
         0
       ]
@@ -580,28 +677,32 @@
       "name": "小心",
       "avatar": "https://pbs.twimg.com/profile_images/2074468518939254784/GD4M1q66_400x400.jpg",
       "verified": false,
-      "bio": "男性现实主义嘴替 | 文字/短视频热评",
+      "bio": "小心点，迷上我的话那就没办法了\n随手吐槽 ｜ 经历记录 ｜ AI & Web3 分享",
       "category": "加密",
-      "followers": 6460,
+      "followers": 8119,
       "posts": [
         127,
         0,
-        0
+        0,
+        8
       ],
       "replies": [
         246,
         0,
-        0
+        0,
+        8
       ],
       "followersGain": [
         0,
         -6,
-        0
+        0,
+        1659
       ],
       "impressions": [
         673294,
         0,
-        0
+        0,
+        5671
       ]
     },
     "vicentyip": {
@@ -610,52 +711,60 @@
       "verified": false,
       "bio": "世上最怕的是“认真”这三个字！",
       "category": "投资",
-      "followers": 64434,
+      "followers": 71733,
       "posts": [
         35,
         0,
-        0
+        0,
+        5
       ],
       "replies": [
         25,
+        0,
         0,
         0
       ],
       "followersGain": [
         0,
         31,
-        301
+        301,
+        7299
       ],
       "impressions": [
         272684,
         0,
-        0
+        0,
+        2461
       ]
     },
     "Mantou_Studio_": {
       "name": "馒头不是程序员",
       "avatar": "https://pbs.twimg.com/profile_images/2072854224057372673/IggjFOHn_400x400.jpg",
       "verified": false,
-      "bio": "被账单追着跑，也不想躺平\n不是程序员，硬用 AI 搭自己的项目\n两个 Codex 20x｜月烧 4000｜全程记录\n普通人怎么用 AI 自救，可以把我当成案例",
+      "bio": "不会写代码的摄影师，带着一群 AI 做 AI 剪辑软件馒头片场。每天发 AI 视频、AI 剪辑、多 AI 协作的真做法，踩坑也发。",
       "category": "独立开发",
-      "followers": 3420,
+      "followers": 3948,
       "posts": [
         165,
+        0,
         0,
         0
       ],
       "replies": [
         240,
         0,
+        0,
         0
       ],
       "followersGain": [
         0,
         -1,
-        15
+        15,
+        528
       ],
       "impressions": [
         261024,
+        0,
         0,
         0
       ]
@@ -664,54 +773,62 @@
       "name": "阿拾🧭",
       "avatar": "https://pbs.twimg.com/profile_images/2105832795637682176/1eWjjxuB_400x400.jpg",
       "verified": false,
-      "bio": "把 X 当游戏打，公开记录每一次内容实验\n打破信息差！\n📊 测流量｜拆爆款｜复盘真实数据\n💬 评论区常驻\n🎯 粉丝目标1w",
+      "bio": "把 X 当游戏打，公开记录每一次内容实验\n打破信息差！\n💬 评论区常驻",
       "category": "AI",
-      "followers": 7547,
+      "followers": 15071,
       "posts": [
         209,
         83,
-        0
+        0,
+        26
       ],
       "replies": [
         221,
         118,
-        0
+        0,
+        137
       ],
       "followersGain": [
         0,
         3,
-        21
+        21,
+        7524
       ],
       "impressions": [
         244655,
         35285,
-        0
+        0,
+        178603
       ]
     },
     "gbox679": {
       "name": "范跑跑",
       "avatar": "https://pbs.twimg.com/profile_images/2109748434408443904/zNM3l0Tj_400x400.jpg",
       "verified": false,
-      "bio": "记录平凡闪光时刻\n烟火 · 日常 · 情绪 · 小欢喜\n每天抓住一束普通的光",
+      "bio": "🔍 像逛早市一样挑 AI 新鲜玩意\n📸 偶尔拍拍糊图、写写碎碎念\n🚶 路过停停脚，啥都能搭两句",
       "category": "投资",
-      "followers": 7695,
+      "followers": 9988,
       "posts": [
         128,
+        0,
         0,
         0
       ],
       "replies": [
         310,
         0,
+        0,
         0
       ],
       "followersGain": [
         0,
         -7,
-        138
+        138,
+        2293
       ],
       "impressions": [
         177602,
+        0,
         0,
         0
       ]
@@ -720,82 +837,94 @@
       "name": "likebookmark.com",
       "avatar": "https://pbs.twimg.com/profile_images/1587451501990944768/tSzVgTmM_400x400.jpg",
       "verified": false,
-      "bio": "互必回fo\n喜欢书签-找网站更简单\n11年跨境老兵｜B2B多平台千万级店群操盘中\n玩AI · vibe coding · 建站 · MJJ · 懂SEO · 玩X · 搞钱 · 毛选\n社媒流量高转化运营分享，记录日常\n实战干货，有用的留给你\nhttps://t.co/fyuLLQ0zjc 收录50000+Ai工具",
+      "bio": "十一年跨境 营销 外贸 出海\nAI重度玩家 Codex Gemini Grok\nX运营新人 涨粉 避坑 技巧 测评\n社媒获客玩家 高转化破局\nvibe coding给自己做工具\nVPS骨灰级MJJ玩家\n生命不息 折腾不止",
       "category": "工具",
-      "followers": 4428,
+      "followers": 8591,
       "posts": [
         189,
         0,
-        0
+        0,
+        71
       ],
       "replies": [
         217,
         0,
-        0
+        0,
+        147
       ],
       "followersGain": [
         0,
         2,
-        159
+        159,
+        4163
       ],
       "impressions": [
         128951,
         0,
-        0
+        0,
+        16992
       ]
     },
     "ThanksuTrump": {
       "name": "猫投鹰 (鹰哥)",
       "avatar": "https://pbs.twimg.com/profile_images/2061283513970860032/Ndq5Vqxe_400x400.jpg",
       "verified": false,
-      "bio": "P+账号目标每日和蓝朋友互动三百次｜X涨粉必看插件 https://t.co/bqMGr3Irhj｜群 https://t.co/OTWMIguhbw (骗子多不要相信私聊必须X确认身份)｜爱好寻找Alpha｜超级个体 Ai X Crypto｜既懂投资，又懂投机｜看得远，出手准。｜一年出手两三次足矣",
+      "bio": "时来天地皆同力，运去英雄不自由。｜值得关注的X懂王｜爱好寻找Alpha｜超级个体 Ai X Crypto｜既懂投资，又懂投机｜看得远，出手准。｜一年出手两三次足矣｜插件放这了 https://t.co/bqMGr3Irhj",
       "category": "加密",
-      "followers": 42262,
+      "followers": 53073,
       "posts": [
         213,
         244,
-        244
+        244,
+        44
       ],
       "replies": [
         200,
         299,
-        320
+        320,
+        148
       ],
       "followersGain": [
         0,
         28,
-        187
+        187,
+        10811
       ],
       "impressions": [
         118235,
         223804,
-        185761
+        185761,
+        525027
       ]
     },
     "seansheen0727": {
       "name": "响当当",
       "avatar": "https://pbs.twimg.com/profile_images/2106799416963407872/eG9NUFjR_400x400.jpg",
       "verified": false,
-      "bio": "记录 分享生活（有关必回）",
+      "bio": "记录 分享生活",
       "category": "AI",
-      "followers": 8826,
+      "followers": 9552,
       "posts": [
         125,
+        0,
         0,
         0
       ],
       "replies": [
         326,
         0,
+        0,
         0
       ],
       "followersGain": [
         0,
         3,
-        10
+        10,
+        726
       ],
       "impressions": [
         66111,
+        0,
         0,
         0
       ]
@@ -804,26 +933,30 @@
       "name": "卧槽牛了",
       "avatar": "https://pbs.twimg.com/profile_images/2099479256875311104/xDl8MnSn_400x400.jpg",
       "verified": false,
-      "bio": "个人重大成就：曾深耕外卖赛道，后转型制造业一线，拥有丰富的送餐与打螺丝经验。现布局X与BTC，计划用几十年时间完成个人财富自由。",
+      "bio": "什么有趣就发什么",
       "category": "生活",
-      "followers": 5230,
+      "followers": 7409,
       "posts": [
         102,
+        0,
         0,
         0
       ],
       "replies": [
         368,
         0,
+        0,
         0
       ],
       "followersGain": [
         0,
         -1,
-        -9
+        -9,
+        2179
       ],
       "impressions": [
         55629,
+        0,
         0,
         0
       ]
@@ -832,28 +965,32 @@
       "name": "黑大王",
       "avatar": "https://pbs.twimg.com/profile_images/2112602217345859584/Dyhb_fpM_400x400.jpg",
       "verified": false,
-      "bio": "青青草原段子手\n经常出没青青草原评论区\n\n偶尔撸毛 狼堡Ai商店：https://t.co/bOyCiJnENH",
+      "bio": "AI × 加密货币 × 独立开发 × 网络玩梗\n\nWeb3偶尔撸毛 狼堡Ai商店：https://t.co/bOyCiJocDf",
       "category": "AI",
-      "followers": 9836,
+      "followers": 15364,
       "posts": [
         199,
         136,
-        39
+        39,
+        2
       ],
       "replies": [
         205,
         396,
-        151
+        151,
+        0
       ],
       "followersGain": [
         0,
         20,
-        273
+        273,
+        5528
       ],
       "impressions": [
         48808,
         30278,
-        22391
+        22391,
+        941
       ]
     },
     "susan16808": {
@@ -862,24 +999,28 @@
       "verified": false,
       "bio": "",
       "category": "生活方式",
-      "followers": 3228,
+      "followers": 6811,
       "posts": [
         36,
+        0,
         0,
         0
       ],
       "replies": [
         45,
         0,
+        0,
         0
       ],
       "followersGain": [
         0,
         36,
-        348
+        348,
+        3583
       ],
       "impressions": [
         15035,
+        0,
         0,
         0
       ]
@@ -890,8 +1031,9 @@
       "verified": false,
       "bio": "Hi I'm Tim—from China with love, chasing crazy adventures to brighten your day!",
       "category": "AI",
-      "followers": 330127,
+      "followers": 350089,
       "posts": [
+        0,
         0,
         0,
         0
@@ -899,14 +1041,17 @@
       "replies": [
         0,
         0,
+        0,
         0
       ],
       "followersGain": [
         0,
         117,
-        774
+        774,
+        19962
       ],
       "impressions": [
+        0,
         0,
         0,
         0
@@ -918,26 +1063,30 @@
       "verified": false,
       "bio": "AI 工具实战分享｜开源项目、效率工具、羊毛福利，讲人话、能上手的才发｜每天更新",
       "category": "AI",
-      "followers": 10228,
+      "followers": 14141,
       "posts": [
         0,
         0,
-        0
+        0,
+        93
       ],
       "replies": [
         0,
         0,
-        0
+        0,
+        147
       ],
       "followersGain": [
         0,
         37,
-        198
+        198,
+        3913
       ],
       "impressions": [
         0,
         0,
-        0
+        0,
+        10581831
       ]
     }
   }
